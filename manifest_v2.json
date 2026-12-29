@@ -1,0 +1,65 @@
+{
+  "item": {
+    "id": "com.test.kernvampire",
+    "restype": "quick_app",
+    "name": "吸血鬼幸存者",
+    "description": "《吸血鬼幸存者 · Kern 重制版》是一款运行在小米手环上的像素割草 Roguelite 游戏，基于 Kern AOT 原生重制。游戏包含 41 名角色、15 张关卡、41 把武器及进化形态、324 个敌人图鉴和 162 项成就；支持角色选择、关卡选择、图鉴与封印、力量强化、奥术卡、成就、战绩、商店与自动存档。游戏已将逻辑画布按屏幕比例扩展，以适配小屏；摇杆固定在左下角；由于手环没有扬声器，音频仅通过蓝牙耳机输出。\n设备固件版本\n小米手环 9 Pro\t3.1.190\n小米手环 10 / 10 NFC\t3.1.33\n小米手环 10 Pro 3.101.043\n小米手环 11 / 11 NFC 4.100.179 / 4.100.211",
+    "preview": [
+      "media/1798559219036.png",
+      "media/1798559220464.png",
+      "media/1798559221630.png"
+    ],
+    "icon": "media/1798559151146.png",
+    "cover": "media/1798558208028.webp",
+    "author": [
+      {
+        "name": "play3",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.5.4",
+      "file_name": "downloads/吸血鬼幸存者 (1).rpk",
+      "versionCode": 11
+    },
+    "xmb10nfc": {
+      "version": "1.5.4",
+      "file_name": "downloads/吸血鬼幸存者 (1).rpk",
+      "versionCode": 11
+    },
+    "xmb11": {
+      "version": "1.5.4",
+      "file_name": "downloads/吸血鬼幸存者 (1).rpk",
+      "versionCode": 11
+    },
+    "xmb10p": {
+      "version": "1.5.4",
+      "file_name": "downloads/吸血鬼幸存者 (1).rpk",
+      "versionCode": 11
+    },
+    "xmb11nfc": {
+      "version": "1.5.4",
+      "file_name": "downloads/吸血鬼幸存者 (1).rpk",
+      "versionCode": 11
+    },
+    "xmb9p": {
+      "version": "1.5.4",
+      "file_name": "downloads/吸血鬼幸存者 (1).rpk",
+      "versionCode": 11
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "required": [
+        {
+          "type": "resource",
+          "id": "kern"
+        }
+      ]
+    }
+  }
+}
