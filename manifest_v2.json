@@ -21,34 +21,70 @@
   "links": [],
   "downloads": {
     "xmb10": {
-      "version": "1.8.1",
-      "file_name": "downloads/xsgxcz.rpk",
-      "versionCode": 26
+      "version": "1.8.3",
+      "file_name": "downloads/xsglr.rpk",
+      "versionCode": 28,
+      "updatelogs": [
+        {
+          "version": "1.8.3",
+          "content": "优化触控，并且增加立即结算,\n修复小屏无法退出的问题"
+        }
+      ]
     },
     "xmb10nfc": {
-      "version": "1.8.1",
-      "file_name": "downloads/xsgxcz.rpk",
-      "versionCode": 26
+      "version": "1.8.3",
+      "file_name": "downloads/xsglr.rpk",
+      "versionCode": 28,
+      "updatelogs": [
+        {
+          "version": "1.8.3",
+          "content": "优化触控，并且增加立即结算,\n修复小屏无法退出的问题"
+        }
+      ]
     },
     "xmb11": {
-      "version": "1.8.1",
-      "file_name": "downloads/xsgxcz.rpk",
-      "versionCode": 26
+      "version": "1.8.3",
+      "file_name": "downloads/xsglr.rpk",
+      "versionCode": 28,
+      "updatelogs": [
+        {
+          "version": "1.8.3",
+          "content": "优化触控，并且增加立即结算,\n修复小屏无法退出的问题"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.8.1",
-      "file_name": "downloads/xsgxcz.rpk",
-      "versionCode": 26
+      "version": "1.8.3",
+      "file_name": "downloads/xsglr.rpk",
+      "versionCode": 28,
+      "updatelogs": [
+        {
+          "version": "1.8.3",
+          "content": "优化触控，并且增加立即结算,\n修复小屏无法退出的问题"
+        }
+      ]
     },
     "xmb11nfc": {
-      "version": "1.8.1",
-      "file_name": "downloads/xsgxcz.rpk",
-      "versionCode": 26
+      "version": "1.8.3",
+      "file_name": "downloads/xsglr.rpk",
+      "versionCode": 28,
+      "updatelogs": [
+        {
+          "version": "1.8.3",
+          "content": "优化触控，并且增加立即结算,\n修复小屏无法退出的问题"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "1.8.1",
-      "file_name": "downloads/xsgxcz.rpk",
-      "versionCode": 26
+      "version": "1.8.3",
+      "file_name": "downloads/xsglr.rpk",
+      "versionCode": 28,
+      "updatelogs": [
+        {
+          "version": "1.8.3",
+          "content": "优化触控，并且增加立即结算,\n修复小屏无法退出的问题"
+        }
+      ]
     }
   },
   "ext": {
