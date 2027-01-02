@@ -21,70 +21,116 @@
   "links": [],
   "downloads": {
     "xmb10": {
-      "version": "1.8.3",
-      "file_name": "downloads/xsglr.rpk",
-      "versionCode": 28,
+      "version": "1.8.5",
+      "file_name": "downloads/xsgxczzd.rpk",
+      "versionCode": 30,
       "updatelogs": [
+        {
+          "version": "1.8.5",
+          "content": "设置里面增加震动,优化蓝牙连接,增加对rw6的适配"
+        },
         {
           "version": "1.8.3",
           "content": "优化触控，并且增加立即结算,\n修复小屏无法退出的问题"
         }
-      ]
+      ],
+      "sha256": "2481dfeb2a4593db1150b248216e6d99c04488cc91265f8230b8508cc48f08e2"
     },
     "xmb10nfc": {
-      "version": "1.8.3",
-      "file_name": "downloads/xsglr.rpk",
-      "versionCode": 28,
+      "version": "1.8.5",
+      "file_name": "downloads/xsgxczzd.rpk",
+      "versionCode": 30,
       "updatelogs": [
+        {
+          "version": "1.8.5",
+          "content": "设置里面增加震动,优化蓝牙连接,增加对rw6的适配"
+        },
         {
           "version": "1.8.3",
           "content": "优化触控，并且增加立即结算,\n修复小屏无法退出的问题"
         }
-      ]
+      ],
+      "sha256": "2481dfeb2a4593db1150b248216e6d99c04488cc91265f8230b8508cc48f08e2"
     },
     "xmb11": {
-      "version": "1.8.3",
-      "file_name": "downloads/xsglr.rpk",
-      "versionCode": 28,
+      "version": "1.8.5",
+      "file_name": "downloads/xsgxczzd.rpk",
+      "versionCode": 30,
       "updatelogs": [
+        {
+          "version": "1.8.5",
+          "content": "设置里面增加震动,优化蓝牙连接,增加对rw6的适配"
+        },
         {
           "version": "1.8.3",
           "content": "优化触控，并且增加立即结算,\n修复小屏无法退出的问题"
         }
-      ]
+      ],
+      "sha256": "2481dfeb2a4593db1150b248216e6d99c04488cc91265f8230b8508cc48f08e2"
     },
     "xmb10p": {
-      "version": "1.8.3",
-      "file_name": "downloads/xsglr.rpk",
-      "versionCode": 28,
+      "version": "1.8.5",
+      "file_name": "downloads/xsgxczzd.rpk",
+      "versionCode": 30,
       "updatelogs": [
+        {
+          "version": "1.8.5",
+          "content": "设置里面增加震动,优化蓝牙连接,增加对rw6的适配"
+        },
         {
           "version": "1.8.3",
           "content": "优化触控，并且增加立即结算,\n修复小屏无法退出的问题"
         }
-      ]
+      ],
+      "sha256": "2481dfeb2a4593db1150b248216e6d99c04488cc91265f8230b8508cc48f08e2"
     },
     "xmb11nfc": {
-      "version": "1.8.3",
-      "file_name": "downloads/xsglr.rpk",
-      "versionCode": 28,
+      "version": "1.8.5",
+      "file_name": "downloads/xsgxczzd.rpk",
+      "versionCode": 30,
       "updatelogs": [
+        {
+          "version": "1.8.5",
+          "content": "设置里面增加震动,优化蓝牙连接,增加对rw6的适配"
+        },
         {
           "version": "1.8.3",
           "content": "优化触控，并且增加立即结算,\n修复小屏无法退出的问题"
         }
-      ]
+      ],
+      "sha256": "2481dfeb2a4593db1150b248216e6d99c04488cc91265f8230b8508cc48f08e2"
     },
     "xmb9p": {
-      "version": "1.8.3",
-      "file_name": "downloads/xsglr.rpk",
-      "versionCode": 28,
+      "version": "1.8.5",
+      "file_name": "downloads/xsgxczzd.rpk",
+      "versionCode": 30,
       "updatelogs": [
+        {
+          "version": "1.8.5",
+          "content": "设置里面增加震动,优化蓝牙连接,增加对rw6的适配"
+        },
         {
           "version": "1.8.3",
           "content": "优化触控，并且增加立即结算,\n修复小屏无法退出的问题"
         }
-      ]
+      ],
+      "sha256": "2481dfeb2a4593db1150b248216e6d99c04488cc91265f8230b8508cc48f08e2"
+    },
+    "xmrw6": {
+      "version": "1.8.5",
+      "file_name": "downloads/xsgxczzd.rpk",
+      "versionCode": 30,
+      "updatelogs": [
+        {
+          "version": "1.8.5",
+          "content": "设置里面增加震动,优化蓝牙连接,增加对rw6的适配"
+        },
+        {
+          "version": "1.8.3",
+          "content": "优化触控，并且增加立即结算,\n修复小屏无法退出的问题"
+        }
+      ],
+      "sha256": "2481dfeb2a4593db1150b248216e6d99c04488cc91265f8230b8508cc48f08e2"
     }
   },
   "ext": {
@@ -94,8 +140,21 @@
         {
           "type": "resource",
           "id": "kern"
+        },
+        {
+          "type": "resource",
+          "id": "canopus_manager"
         }
       ]
+    },
+    "resourceCryptoV2": {
+      "xmb10": "2481dfeb2a4593db1150b248216e6d99c04488cc91265f8230b8508cc48f08e2",
+      "xmb10nfc": "2481dfeb2a4593db1150b248216e6d99c04488cc91265f8230b8508cc48f08e2",
+      "xmb11": "2481dfeb2a4593db1150b248216e6d99c04488cc91265f8230b8508cc48f08e2",
+      "xmb10p": "2481dfeb2a4593db1150b248216e6d99c04488cc91265f8230b8508cc48f08e2",
+      "xmb11nfc": "2481dfeb2a4593db1150b248216e6d99c04488cc91265f8230b8508cc48f08e2",
+      "xmb9p": "2481dfeb2a4593db1150b248216e6d99c04488cc91265f8230b8508cc48f08e2",
+      "xmrw6": "2481dfeb2a4593db1150b248216e6d99c04488cc91265f8230b8508cc48f08e2"
     }
   }
 }
